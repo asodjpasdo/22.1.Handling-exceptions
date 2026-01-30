@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Исходные файлы">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Файлы заголовков">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Файлы ресурсов">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Fractions">
+      <UniqueIdentifier>{3f378e09-aa0e-4302-80cd-59c26a71babe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Geometry">
+      <UniqueIdentifier>{f6268a0b-ac21-430a-ab86-74a3367afa48}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Geometry\D2">
+      <UniqueIdentifier>{ced6eb10-ef9b-4d50-a89f-57c9cd4dc105}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Geometry\D3">
+      <UniqueIdentifier>{67d38f53-118c-4dac-89ee-e94a99c32b3c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="math.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Fractions.h">
+      <Filter>Fractions</Filter>
+    </ClInclude>
+    <ClInclude Include="PointD2.h">
+      <Filter>Geometry\D2</Filter>
+    </ClInclude>
+    <ClInclude Include="PointD3.h">
+      <Filter>Geometry\D3</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
